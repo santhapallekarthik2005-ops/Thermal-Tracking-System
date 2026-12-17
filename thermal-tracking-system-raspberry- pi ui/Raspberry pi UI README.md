@@ -11,7 +11,7 @@
 
 ## 📖 Project Overview
 
-This project is a **fault-tolerant, safety-critical thermal tracking system** designed to detect and track heat sources using IR sensors and servo motors. 
+This project is a thermal tracking system designed to detect and track heat sources using IR sensors and servo motors. 
 
 What makes this project unique is its **tri-node architecture**. Rather than relying on a single board, the system is divided by responsibility to ensure safety and real-time performance:
 1. **Real-Time Core (Blue Pill):** Bare-metal sensor acquisition, filtering, and servo control.
