@@ -1,0 +1,104 @@
+﻿# Build directories
+**/build/
+**/Debug/
+**/Release/
+cmake-build-*/
+
+# Compiled firmware and objects
+*.elf
+*.hex
+*.bin
+*.map
+*.o
+*.obj
+*.a
+*.su
+*.d
+
+# Python environments and caches
+.venv/
+venv/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Runtime logs
+logs/
+*.log
+
+# Git and IDE
+.git/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa
+id_ed25519
+
+# Old source backups
+*.backup*
+*_backup.*
+*.damaged_backup
+*.before_*
+backups/
+
+# Local editor settings
+.vscode/
+.idea/
+
+# Build output
+build/
+Debug/
+Release/
+cmake-build-*/
+
+# Compiled files
+*.elf
+*.hex
+*.bin
+*.map
+*.o
+*.a
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Logs and temporary files
+*.log
+logs/
+
+# Old source backups
+*.backup*
+*_backup.*
+*.damaged_backup
+*.before_*
+backups/
+
+# Local captures and media
+images/
+images and videos/
+logic analyzer test/
+
+# Local-only flash reference
+bluepill_firmware/flashcmd
+# Local scripts and generated reports
+prepare_github.ps1
+*_audit_*.txt
+*.hal-backup.txt
+sensor_test/
+# Source backups
+
+# Local flashing commands
+bluepill_firmware/flashcmd.txt
